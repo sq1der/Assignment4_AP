@@ -1,0 +1,10 @@
+streamlit
+requests
+google-api-python-client
+langchain
+cohere
+chromadb
+beautifulsoup4
+ollama
+Pillow
+python-dotenv
